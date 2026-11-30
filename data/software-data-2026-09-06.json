@@ -1,6 +1,14 @@
 [
   {
     "type": "software",
+    "category": "Games",
+    "title": "drive",
+    "url": "https://github.com/haesleinhuepf/drive",
+    "description": "A 3D driving simulation browser-game based on OpenStreetMap data.",
+    "image": "https://github.com/haesleinhuepf/drive/blob/main/docs/teaser.gif?raw=true"
+  },
+  {
+    "type": "software",
     "category": "Generative AI / LLMs",
     "title": "sand-bob",
     "url": "https://haesleinhuepf.github.io/sand-bob/",
