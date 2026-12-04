@@ -1,6 +1,18 @@
 [
   {
     "year": 2026,
+    "title": "Künstliche Intelligenz im Hochschulalltag - Was geht, was darf man, was nicht?",
+    "venue": "KI-Tag an der Macromedia University Leipzig",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://doi.org/10.5281/zenodo.24727557"
+      }
+    ],
+    "image": "https://github.com/haesleinhuepf/haesleinhuepf.github.io/blob/master/images/24727557.png?raw=true"
+  },
+  {
+    "year": 2026,
     "title": "AI-assisted Data Analysis on sovereign IT infrastructure",
     "venue": "RDM lectures at University Library Leipzig",
     "links": [
