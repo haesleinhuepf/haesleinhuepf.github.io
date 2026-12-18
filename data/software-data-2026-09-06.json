@@ -1,6 +1,22 @@
 [
   {
     "type": "software",
+    "category": "Generative AI / LLMs",
+    "title": "Plauderkrake",
+    "url": "https://github.com/scads/plauderkrake",
+    "description": "A local chat GUI: Open WebUI as the frontend, any number of OpenAI-compatible LLM servers (a local Ollama, university and research LLM services, ...) as backends.",
+    "image": "https://github.com/ScaDS/plauderkrake/raw/main/docs/images/teaser.png?raw=true"
+  },
+  {
+    "type": "software",
+    "category": "GPU-accelerated image processing",
+    "title": "pixels",
+    "url": "https://github.com/haesleinhuepf/pixels",
+    "description": "A browser-only, mobile-friendly image editor. Images are processed on your device; there is no application server or account.",
+    "image": "https://github.com/haesleinhuepf/haesleinhuepf.github.io/blob/master/images/pixels-teaser.png?raw=true"
+  },
+  {
+    "type": "software",
     "category": "Games",
     "title": "drive",
     "url": "https://github.com/haesleinhuepf/drive",
